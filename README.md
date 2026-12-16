@@ -1,8 +1,20 @@
 # OnePointCTF
 
+**简体中文** · [English overview](README.en.md) · [先看一道例题](course/ch16/README.md)
+
 **一关只练一个知识点。** 这里有 18 道 Linux 二进制练习和 6 道 Windows PE 脱壳实验题。每关附上作答所需的记录，先自己判断，再展开提示、推导和当时的笔记。
 
 [从第一关开始](course/ch01/README.md)　·　[直接做 UPX 实验](upx/README.md)　·　[翻看学习手记](notes/README.md)
+
+## 先试一道题
+
+一幅小图只有 **8 个像素**，每个像素的红、绿、蓝三个分量各占 16 位。每 8 位是 1 字节，像素之间没有填充。存下这些像素需要多少字节？
+
+[打开第 16 关](course/ch16/README.md)，算出结果后再展开推导。也可以运行 `python play.py ch16`，输入一个十进制整数让程序判题。卡住时输入 `?` 看提示。
+
+![第 16 关终端文字演示，输入问号后显示计算提示](docs/pixels.gif)
+
+[查看静态图](docs/pixels.png) · 演示按本地程序的实际输出排版，题目和提示均为中文。
 
 ## 怎么闯关
 
